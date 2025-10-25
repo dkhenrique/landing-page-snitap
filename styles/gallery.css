@@ -101,3 +101,15 @@ section.gallery {
     transform: translateY(100%);
   }
 }
+
+@media (width <= 40rem) {
+  section.gallery {
+    & .content {
+      grid-template-areas: 
+        "A"
+        "B"
+        "C"
+        "D";
+    }
+  }
+}
